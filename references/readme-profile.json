@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 012｜Geometry of Life: makes the subject of a photo emerge from a geometric line field: dense repeated lines, offset strokes, short loops and slightly jittery traces gather into a clearly readable silhouette with a restless interior, while finer, sparser, lighter lines spread outward along horizontals, verticals, diagonals, arcs, tangents or a hidden grid — dense at the centre, sparse at the edges — all in one main line colour taken from the photo's most vivid, characterful hue and purified, on a clean light background with tiny black-grey typography such as a short title, numbers, a reflective line, scale marks or micro notes aligned to the geometry. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-012 or asks for geometric line-field posters, one-colour line art or experimental linear illustration from a photo.",
-  "short_description": "生命几何：让主体从一种生命色的高密线场中聚合显形，外围是几何秩序的细线",
+  "short_description": "单色密线影·几何网格构图·勘测图纸：让主体从一种生命色的高密线场中聚合显形，外围是几何秩序的细线",
   "zh-CN": {
-    "name": "生命几何",
+    "name": "单色密线影·几何网格构图·勘测图纸",
+    "old_name": "生命几何",
+    "open": "像工程师拿圆规直尺重画了一张测绘图。中间用颤笔叠出单色线影，外头再用圆弧和小字框住。",
+    "points": [
+      {
+        "title": "给大黄鸭写观测报告",
+        "text": "充气大黄鸭浮在雾里，画里却给它立了刻度尺。左上角还标着「目标未知、距离12.6米」。玩具鸭配上严肃的测绘数据，越正经越好笑。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "借墙上的红来画人",
+        "text": "细密的交叉线把梵高自画像织了出来。用的红棕，就是从原画那面红墙借来的。皮帽叠得密，绷带留得疏，只靠这一种颜色也分得出深浅。",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "先从原图挑一种亮色，用高密度颤抖线条把主体叠出来。再往外拉细圆弧和切线，建起网格秩序。最后在四周排上极小编号和短词，收住中间的躁动。",
+    "trick_prompt": "浅米白底单色线性海报，从原图取一种亮色；主体用高密度微抖线条叠出，外围拉细圆弧与切线，四周配极小黑灰编号和短词。",
+    "when": "带一抹亮色的照片，比如单人肖像、街头路标或几何静物。",
     "tagline": "让照片主体从一片单色高密线场中聚合显形，外围由几何秩序的细线向外散开。",
     "look": "主体由大量重复线、错位描线、短促回环和轻微抖动的轨迹聚合出来，边缘清楚可认，内部保持流动和不安定。外围是同色但更细、更疏、更轻的线，沿水平、垂直、斜线、圆弧、切线或隐形网格向外扩散，形成中心密、外围疏的张力。颜色只有一种主线色，取照片里最有生命力、最能代表主体的那个颜色，并提纯提亮，底色是干净的浅色。文字是黑灰色的极小微排版：短标题、编号、一句哲理短句、状态词、标尺或微型注释，沿几何轴线横排、竖排或旋转。",
     "traits": [

@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-012"
-  short_description: "生命几何：让主体从一种生命色的高密线场中聚合显形，外围是几何秩序的细线"
+  short_description: "单色密线影·几何网格构图·勘测图纸：让主体从一种生命色的高密线场中聚合显形，外围是几何秩序的细线"
   default_prompt: "Use $xxd-panel-012 to turn my photo into Geometry of Life artwork."
 
 policy:
