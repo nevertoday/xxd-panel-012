@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 012｜Geometry of Life
+# XXD Panel 012｜Dense Monochrome Linework · Geometric Grid · Survey Drawing
 
 **Lets the subject of a photo gather out of a dense one-colour line field, with geometric fine lines spreading around it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks like an engineer redrew the scene as a survey drawing with a compass and ruler. In the centre, slightly trembling strokes build up dense monochrome linework, framed by fine arcs and tiny text.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090105514499911807"><img src="./assets/examples/sample-02.jpg" alt="Observation report on a yellow duck"></a><br><strong>Observation report on a yellow duck</strong><br>In the first poster, a giant inflatable yellow duck floats in the fog, yet the drawing sets a measuring scale beside it. The top-left corner even reads “SUBJECT: UNKNOWN” and “DISTANCE: 12.6M”. Putting a toy duck next to deadpan survey data gets funnier the more seriously the poster takes it.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090105514499911807"><img src="./assets/examples/sample-01.jpg" alt="Borrowing the wall&#x27;s red for a portrait"></a><br><strong>Borrowing the wall's red for a portrait</strong><br>In the second poster, fine cross-hatching weaves Van Gogh's bandaged-ear self-portrait together. The reddish-brown ink is borrowed straight from the red wall in the original painting. The hatching is densely layered on the fur cap and left sparse on the bandage, so a single colour is still enough to show light and shade.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Start by picking one bright colour from the original photo and layering up the subject in dense, slightly trembling monochrome linework. Next, extend fine arcs and tangents outward to establish a geometric grid. Finally, place tiny reference numbers and short phrases around the edges to hold the restless centre in check.
+
+Copy this line:
+
+> Monochrome linework poster on a pale off-white background, using one bright colour sampled from the original photo; build the subject with dense, slightly trembling lines, extend fine arcs and tangents outward to form a geometric grid, and add tiny black and grey reference numbers and short phrases around the edges.
+
+**When to use it:** Photos with a pop of bright colour, such as a solo portrait, a street sign, or a geometric still life.
+
+**Formerly:** Geometry of Life<br>**Keywords:** Dense line field · Thinning edges · Geometric structure · Single line colour · Emergence
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 012 prompt.
 
-- **What it looks like:** The subject is built from many repeated lines, offset strokes, short loops and slightly jittery traces; its edge stays clear and recognisable while its interior keeps moving. Around it, finer, sparser and lighter lines in the same colour spread outward along horizontals, verticals, diagonals, arcs, tangents or a hidden grid, dense at the centre and thin at the edges. There is only one main line colour, the most vivid and characterful hue of the subject in your photo, purified and brightened, on a clean light ground. Text is tiny black-grey typography: a short title, numbers, a reflective line, state words, scale marks or micro notes, set horizontally, vertically or rotated along the geometric axes.
-- **Keywords:** Dense line field · Thinning edges · Geometric structure · Single line colour · Emergence
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
